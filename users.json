@@ -1,0 +1,14 @@
+{
+  "_id": 1,
+  "name": "Juan Pérez",
+  "email": "juanperez@example.com",
+  "country": "Colombia",
+  "prefer_genders": ["Acción", "Comedia"],
+  "historial_looks": [
+    {
+      "content_id": 1,
+      "date": "2025-08-01T20:00:00Z",
+      "duration": 85
+    }
+  ]
+}

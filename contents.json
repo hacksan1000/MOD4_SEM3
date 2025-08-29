@@ -1,0 +1,16 @@
+{
+  "_id": 1,
+  "type": "película", 
+  "tittle": "Matrix",
+  "duration": 136,
+  "year": 1999,
+  "gender": ["Acción", "Ciencia ficción"],
+  "actors": ["Keanu Reeves", "Laurence Fishburne"],
+  "valorations": [
+    {
+      "user_id": 1,
+      "score": 5,
+      "coment": "Increíble"
+    }
+  ]
+}
